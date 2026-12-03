@@ -98,4 +98,5 @@ add_executable(DSA_C
         DAA/dp_0_1_knapsack.c
         sum_of_subnest.c
         DAA/sum_of_subnest.c
-        DAA/n_queen.c)
+        DAA/n_queen.c
+        DAA/rabin_karp.c)
